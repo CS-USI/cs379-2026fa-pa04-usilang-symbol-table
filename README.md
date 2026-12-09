@@ -1,7 +1,5 @@
 # PA 4: The USILang Symbol Table
 
-Public template: https://github.com/CS-USI/cs379-2026fa-pa04-usilang-symbol-table
-
 Due **Monday, September 21, 2026 at 11:59 PM**.
 
 ## Bring forward PA 2 and PA 3
@@ -23,7 +21,7 @@ Paste your own completed PA 2 `lexer.py` and PA 3 `parser.py` in first
 python test_symtable.py
 ```
 Complete `Environment` and `check_program` in `symtable.py`. The
-harness tests `Environment` directly, then checks valid programs
+test script tests `Environment` directly, then checks valid programs
 resolve cleanly, replays the Part A duplicate-declaration trace, and
 confirms use-before-declare / undeclared-assignment cases raise
 `SemanticError`. Success Token prints once every check passes.
